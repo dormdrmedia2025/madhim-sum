@@ -50,12 +50,8 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 nav .stamp{color:#fff;border-color:#fff}
 nav.solid .stamp{color:var(--red);border-color:var(--red)}
 nav .btn{padding:.55rem 1.2rem;font-size:.95rem}
-.nav-kosher{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;height:40px;padding:0 9px;border:2.5px solid #E8222A;border-radius:6px;color:#E8222A;line-height:1;filter:url(#rough);position:relative;font-family:inherit;flex:none}
-.nav-kosher::after{content:"";position:absolute;inset:2px;border:1px solid currentColor;border-radius:3px}
-.nav-kosher b{font-weight:900;font-size:17px}
-.nav-kosher i{font-style:normal;font-weight:900;font-size:6px;letter-spacing:.25em;padding-inline-start:.25em;margin-top:1px}
-nav.solid .nav-kosher{color:#D3191F;border-color:#D3191F}
 nav .nav-ic{width:40px;height:40px}
+nav .nav-k{font-weight:800;font-size:13px;padding:0;letter-spacing:0}
 nav.solid .btn-ghost{color:var(--ink);border-color:var(--ink);background:transparent}
 
 /* hero */
@@ -208,7 +204,6 @@ footer small{font-size:.9rem}
   .hero .cta .btn svg{width:18px;height:18px}
   .chips{margin-top:1.6rem}
   nav .nav-ic{width:44px;height:44px}
-  .nav-kosher{height:44px;padding:0 8px}
   footer{padding-bottom:120px}
   .mbar{display:flex;position:fixed;inset:auto 0 0 0;z-index:55;background:var(--paper);padding:.6rem .8rem calc(.6rem + env(safe-area-inset-bottom));gap:.6rem;box-shadow:0 -6px 20px rgba(0,0,0,.12)}
   .mbar .btn{flex:1;padding:.75rem .5rem;font-size:.98rem}
@@ -216,17 +211,16 @@ footer small{font-size:.9rem}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.6"/></filter></defs></svg>
 
 <nav id="nav">
   <div class="wrap">
     <a href="#top" class="mark" aria-label="מדהים סאם">מדהים <span class="nav-stamp" role="img" aria-label="סאם"></span></a>
     <div style="display:flex;gap:.5rem;align-items:center">
       <a class="btn btn-ghost hide-m" data-wa href="#" target="_blank" rel="noopener">וואטסאפ</a>
-      <span class="nav-kosher" role="img" aria-label="כשר"><b>כשר</b><i>KOSHER</i></span>
       <a class="btn btn-ghost btn-ic nav-ic" data-ig href="#" target="_blank" rel="noopener" aria-label="אינסטגרם"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
       <a class="btn btn-ghost btn-ic nav-ic" data-tel href="#" aria-label="התקשרו אלינו"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
       <a class="btn btn-red" href="#contact">קבלו הצעת מחיר</a>
+      <span class="btn btn-ghost btn-ic nav-ic nav-k" role="img" aria-label="כשר">כשר</span>
     </div>
   </div>
 </nav>
